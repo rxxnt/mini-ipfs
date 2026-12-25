@@ -1,0 +1,11 @@
+**
+!requirements*.txt
+!ipfs_node/
+!ipfs_node/*.py
+!uploader/
+!uploader/*.py
+!api_models.py
+!pytest.ini
+!tests/
+!tests/*.py
+**/__pycache__/
